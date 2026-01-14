@@ -1,0 +1,5 @@
+﻿tipo,punto,orientacion,valor,estilo,color,label
+Caudales,LSO-6,v,01-01-2005,-,#FF0000,Detención pozos
+Niveles,LSO-6,h,2881.7,-,#AE6C52,Cota Terreno
+Niveles,LSO-6,h,2845.7,-,#7030A0,Contacto UH3
+Quimica,LSO-6,v,01-01-2017,-,#FF0000,Cambio concentración
